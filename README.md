@@ -1,7 +1,7 @@
 # <h1 align="center">Hi there, I'm Noman Ali 👋</h1>
 
 <p align="center">
-  <strong>🚀 React Native Full Stack Developer | Mobile & Web Applications</strong>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=520&lines=React+Native+Full+Stack+Developer;Cross-Platform+Mobile+Architect;Building+Production-Ready+Apps" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -86,19 +86,19 @@ I am a **React Native Full Stack Developer** dedicated to building modern, respo
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=noman-ali24&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" alt="Noman's GitHub stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=noman-ali24&show_icons=true&theme=tokyonight&hide_border=false" alt="Noman's GitHub stats" />
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=noman-ali24&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=noman-ali24&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=noman-ali24&theme=tokyonight&hide_border=false&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=noman-ali24&theme=tokyonight&hide_border=false&layout=compact" alt="Top Languages" />
 </p>
 
 ---
 
 <p align="center">
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=noman-ali24&icon=0&color=0" alt="Profile Views" /></a>
+  <img src="https://komarev.com/ghpvc/?username=noman-ali24&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
